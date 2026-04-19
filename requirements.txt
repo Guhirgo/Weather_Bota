@@ -1,0 +1,3 @@
+aiogram==3.27.0
+tzdata
+python-dotenv
